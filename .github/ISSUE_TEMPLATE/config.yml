@@ -1,0 +1,6 @@
+blank_issues_enabled: true
+
+contact_links:
+  - name: Report a security problem
+    url: https://github.com/Hsoofi82/history-ghost/security/advisories/new
+    about: Please report vulnerabilities privately instead of opening an issue.

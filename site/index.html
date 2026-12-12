@@ -1,0 +1,512 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>History Ghost — Automatically remove adult pages from your browser history</title>
+  <meta name="description" content="History Ghost is a free, open-source browser extension that deletes adult-content pages and sites from your browsing history in real time. Works in Chrome, Edge, Brave, Opera, Vivaldi and Firefox. 100% local and private.">
+  <meta name="keywords" content="history ghost, delete adult history, browser history cleaner, remove adult sites from history, chrome extension, firefox addon, privacy extension, automatic history cleaner, adult content filter, manifest v3">
+  <meta name="author" content="Hsoofi82">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://hsoofi82.github.io/history-ghost/">
+  <link rel="alternate" hreflang="en" href="https://hsoofi82.github.io/history-ghost/">
+  <link rel="alternate" hreflang="fa" href="https://hsoofi82.github.io/history-ghost/fa/">
+  <link rel="alternate" hreflang="x-default" href="https://hsoofi82.github.io/history-ghost/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="History Ghost">
+  <meta property="og:title" content="History Ghost — Automatically remove adult pages from your browser history">
+  <meta property="og:description" content="Free, open-source extension that removes adult-content pages and sites from your browser history in real time. Chrome, Edge, Brave, Opera, Vivaldi and Firefox. Nothing leaves your device.">
+  <meta property="og:url" content="https://hsoofi82.github.io/history-ghost/">
+  <meta property="og:image" content="https://hsoofi82.github.io/history-ghost/assets/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="fa_IR">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="History Ghost — remove adult pages from your browser history">
+  <meta name="twitter:description" content="Free, open-source extension for Chrome, Edge, Brave, Opera, Vivaldi and Firefox. Real-time, local, private.">
+  <meta name="twitter:image" content="https://hsoofi82.github.io/history-ghost/assets/og.png">
+
+  <link rel="icon" type="image/png" sizes="128x128" href="assets/icon128.png">
+  <link rel="apple-touch-icon" href="assets/icon128.png">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="stylesheet" href="assets/site.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "History Ghost",
+        "applicationCategory": "BrowserApplication",
+        "applicationSubCategory": "Privacy extension",
+        "operatingSystem": "Chrome, Edge, Brave, Opera, Vivaldi, Firefox",
+        "softwareVersion": "6.2.0",
+        "datePublished": "2026-12-12",
+        "url": "https://hsoofi82.github.io/history-ghost/",
+        "downloadUrl": "https://github.com/Hsoofi82/history-ghost/releases/latest",
+        "image": "https://hsoofi82.github.io/history-ghost/assets/og.png",
+        "license": "https://github.com/Hsoofi82/history-ghost/blob/main/LICENSE",
+        "isAccessibleForFree": true,
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+        "author": { "@type": "Person", "name": "Hsoofi82", "url": "https://github.com/Hsoofi82" },
+        "description": "Browser extension that removes adult-content pages and sites from your browsing history in real time. Everything runs on your device.",
+        "featureList": [
+          "Removes matching pages from history as you browse",
+          "Two-tier word list in English, Persian and Finglish",
+          "Built-in list of adult sites plus optional community list of about 400,000 domains",
+          "Optional local scan of the visible page text",
+          "Full history scan, word list export and import",
+          "Works in Chrome, Edge, Brave, Opera, Vivaldi and Firefox"
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Does History Ghost send my browsing data anywhere?",
+            "acceptedAnswer": { "@type": "Answer", "text": "No. Every check runs inside your browser. The only network request the extension ever makes is the optional download of the community domain list from GitHub, and only after you turn that option on." }
+          },
+          {
+            "@type": "Question",
+            "name": "Which browsers are supported?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Chrome, Edge, Brave, Opera, Vivaldi, Arc, Yandex and other Chromium browsers use the Chromium package. Firefox, LibreWolf, Waterfox and other Firefox-based browsers use the Firefox package." }
+          },
+          {
+            "@type": "Question",
+            "name": "Does it block pages or only clean history?",
+            "acceptedAnswer": { "@type": "Answer", "text": "It only removes entries from your browsing history. It does not block, hide or change any page you visit." }
+          },
+          {
+            "@type": "Question",
+            "name": "Can it remove pages that are already in my history?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Yes. Open the popup and press Scan entire history. The extension checks every stored entry, including subdomains of blocked sites, and removes the matches." }
+          },
+          {
+            "@type": "Question",
+            "name": "Why is a normal page sometimes removed?",
+            "acceptedAnswer": { "@type": "Answer", "text": "A strong word in the address or title removes the page on a single match. If an ordinary site uses such a word, add it to the allow list through Export, edit the JSON file and Import it again." }
+          },
+          {
+            "@type": "Question",
+            "name": "Is it free and open source?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Yes. History Ghost is released under the MIT license and the full source code is on GitHub." }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <div class="glow" aria-hidden="true"></div>
+  <div class="grid-lines" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="./">
+        <img src="assets/icon128.png" width="30" height="30" alt="History Ghost icon">
+        <span>History Ghost</span>
+      </a>
+      <nav class="nav-links" aria-label="Sections">
+        <a href="#how">How it works</a>
+        <a href="#demo">Try it</a>
+        <a href="#features">Features</a>
+        <a href="#privacy">Privacy</a>
+        <a href="#install">Install</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <span class="lang" role="group" aria-label="Language">
+        <a href="./" aria-current="true" hreflang="en">EN</a>
+        <a href="fa/" hreflang="fa">فارسی</a>
+      </span>
+      <a class="btn btn-ghost btn-sm" href="https://github.com/Hsoofi82/history-ghost" rel="noopener">
+        GitHub ★ <span data-stars>0</span>
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <section class="hero">
+        <div>
+          <span class="eyebrow">Free · Open source · Manifest V3 · <span data-release-tag>v6.2.0</span></span>
+          <h1>Your history, minus the parts you would rather <span class="ghost-text">never see</span>.</h1>
+          <p class="lead">
+            History Ghost watches every page you visit and removes adult-content pages and sites from your
+            browser history the moment they appear. It runs on your device, in real time, and sends nothing anywhere.
+          </p>
+          <div class="cta-row">
+            <a class="btn btn-primary" data-asset="chromium" href="https://github.com/Hsoofi82/history-ghost/releases/latest">Download for your browser</a>
+            <a class="btn btn-ghost" href="#install">Install in 30 seconds</a>
+            <a class="btn btn-ghost" href="https://github.com/Hsoofi82/history-ghost" rel="noopener">View source</a>
+          </div>
+          <p class="cta-note">
+            Works in Chrome, Edge, Brave, Opera, Vivaldi and Firefox. No account, no tracking, no ads.
+          </p>
+        </div>
+
+        <div class="hero-art">
+          <div class="ghost-stage">
+            <span class="ghost-tag">real time</span>
+            <img class="ghost-svg" src="assets/ghost.svg" width="320" height="352" alt="The History Ghost mascot floating above a browsing history list">
+            <div class="history-card" aria-hidden="true">
+              <div class="hc-title"><span>History</span><span>just now</span></div>
+              <div class="hc-row clean"><span class="dot"></span><span class="txt">en.wikipedia.org/wiki/Internet_history</span></div>
+              <div class="hc-row removed"><span class="dot"></span><span class="txt">site-a.example/watch/…</span></div>
+              <div class="hc-row removed"><span class="dot"></span><span class="txt">site-b.example/video/…</span></div>
+              <div class="hc-row clean"><span class="dot"></span><span class="txt">example.org/blog/how-browsers-work</span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="stats">
+        <div class="stat"><div class="num">3,055</div><div class="lbl">words in English, Persian and Finglish</div></div>
+        <div class="stat"><div class="num">423</div><div class="lbl">adult sites in the built-in list</div></div>
+        <div class="stat"><div class="num">~400,000</div><div class="lbl">extra domains with the optional list</div></div>
+        <div class="stat"><div class="num">0</div><div class="lbl">bytes of browsing data sent</div></div>
+      </div>
+    </div>
+
+    <section id="how">
+      <div class="container">
+        <div class="section-head">
+          <h2>How it works</h2>
+          <p>Four steps, all inside your browser. A page is checked when you visit it, not hours later.</p>
+        </div>
+        <div class="pipeline">
+          <div class="step-card">
+            <div class="n">1</div>
+            <h3>You visit a page</h3>
+            <p>The extension is notified as soon as the address, the title or the navigation changes.</p>
+          </div>
+          <div class="step-card">
+            <div class="n">2</div>
+            <h3>The address and title are checked</h3>
+            <p>Against the site list, then against the two-tier word list. Obfuscation such as digits, symbols and zero-width characters is undone first.</p>
+          </div>
+          <div class="step-card">
+            <div class="n">3</div>
+            <h3>The page text is checked</h3>
+            <p>If you enabled it, the visible text is scored locally. Only a yes or no answer is passed to the extension; the text is never stored or sent.</p>
+          </div>
+          <div class="step-card">
+            <div class="n">4</div>
+            <h3>The entry is removed</h3>
+            <p>The page disappears from history, and every stored page of a blocked site goes with it. The counter in the popup goes up.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="demo">
+      <div class="container">
+        <div class="section-head">
+          <h2>Try the detector</h2>
+          <p>This runs the extension's own matcher and its real word list on whatever you type. Nothing you enter leaves this page.</p>
+        </div>
+        <div class="card demo">
+          <div>
+            <div class="chips">
+              <button class="chip" type="button" data-example="https://en.wikipedia.org/wiki/Internet_history|History of the Internet|">Neutral page</button>
+              <button class="chip" type="button" data-example="https://example.edu/courses/adult-education|Adult education center|">One contextual word</button>
+              <button class="chip" type="button" data-example="https://example.com/shop|Lingerie and underwear shop|">Two contextual words</button>
+            </div>
+            <div class="field">
+              <label for="demo-url">Page address</label>
+              <input id="demo-url" type="url" inputmode="url" spellcheck="false" value="https://en.wikipedia.org/wiki/Internet_history" placeholder="https://example.com/page">
+            </div>
+            <div class="field">
+              <label for="demo-title">Page title</label>
+              <input id="demo-title" type="text" spellcheck="false" value="History of the Internet" placeholder="Title of the page">
+            </div>
+            <div class="field">
+              <label for="demo-text">Visible page text (optional, scanned locally)</label>
+              <textarea id="demo-text" rows="3" spellcheck="false" placeholder="Paste some text to run the page-text rule"></textarea>
+            </div>
+            <p class="note">The site list is also checked, so you can paste any address. Strong words remove a page on one match; contextual words need two.</p>
+          </div>
+
+          <div class="verdict is-kept" id="demo-result" aria-live="polite">
+            <div class="verdict-head">
+              <span class="verdict-badge" id="demo-badge">LOADING</span>
+            </div>
+            <div class="rule" id="demo-rule">Loading the word list…</div>
+            <div class="meters">
+              <div class="meter"><div class="k">Strong words</div><div class="v" id="demo-strong">–</div></div>
+              <div class="meter"><div class="k">Contextual words</div><div class="v" id="demo-contextual">–</div></div>
+              <div class="meter"><div class="k">Site list</div><div class="v" id="demo-domain">–</div></div>
+              <div class="meter"><div class="k">Page text (strong / contextual)</div><div class="v" id="demo-page">–</div></div>
+            </div>
+            <ul class="reasons" id="demo-reasons"></ul>
+            <div class="timing" id="demo-time"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="popup">
+      <div class="container">
+        <div class="popup-wrap">
+          <div class="popup-frame" title="Interactive preview of the History Ghost popup">
+            <iframe src="assets/popup-demo.html" loading="lazy" title="History Ghost popup preview"></iframe>
+          </div>
+          <div>
+            <div class="section-head">
+              <h2>The whole extension in one small popup</h2>
+              <p>This is the real popup, running against sample data. Flip a switch or press a button and watch it answer.</p>
+            </div>
+            <ul class="steps">
+              <li><strong>Auto-clean</strong> removes matching pages as you browse.</li>
+              <li><strong>Scan page content</strong> adds the local text check.</li>
+              <li><strong>Community site list</strong> adds about 400,000 domains, refreshed weekly.</li>
+              <li><strong>Scan entire history</strong> cleans what is already stored.</li>
+              <li><strong>Export, import, reset</strong> let you edit the word list in any text editor.</li>
+            </ul>
+            <p class="note">The preview shows invented numbers. In your browser the counters are your own.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="features">
+      <div class="container">
+        <div class="section-head">
+          <h2>Features</h2>
+          <p>Built to be quiet, fast and hard to fool.</p>
+        </div>
+        <div class="features">
+          <div class="feature">
+            <div class="ico" aria-hidden="true">⚡</div>
+            <h3>Real-time removal</h3>
+            <p>Pages are checked as they load, so the entry never sits in your history waiting for a nightly job.</p>
+          </div>
+          <div class="feature">
+            <div class="ico" aria-hidden="true">🧠</div>
+            <h3>Two-tier word list</h3>
+            <p>Strong words remove a page on one match. Contextual words such as “adult” need two, so ordinary pages survive.</p>
+          </div>
+          <div class="feature">
+            <div class="ico" aria-hidden="true">🌍</div>
+            <h3>Three languages</h3>
+            <p>English, Persian and Finglish terms are matched, including Arabic letter forms used in Persian text.</p>
+          </div>
+          <div class="feature">
+            <div class="ico" aria-hidden="true">🕵️</div>
+            <h3>Obfuscation-proof</h3>
+            <p>Leet digits, symbols inside words, spaced-out letters, zero-width characters and percent-encoding are all undone before matching.</p>
+          </div>
+          <div class="feature">
+            <div class="ico" aria-hidden="true">🧹</div>
+            <h3>Whole-site cleanup</h3>
+            <p>When a site matches, every stored page of that domain and its subdomains is removed, not just the page you visited.</p>
+          </div>
+          <div class="feature">
+            <div class="ico" aria-hidden="true">🪶</div>
+            <h3>Light on resources</h3>
+            <p>The matcher is compiled once, a text check takes about two milliseconds, and nothing runs while no page is loading.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="privacy">
+      <div class="container">
+        <div class="section-head">
+          <h2>Privacy</h2>
+          <p>Your browsing data stays on your device. Here is exactly what the extension reads and what it sends.</p>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>What</th><th>Where it happens</th><th>Leaves your device?</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Page addresses and titles</td><td>Checked in the extension</td><td class="good">No</td></tr>
+              <tr><td>Visible page text (optional)</td><td>Scored in the page, only yes or no is passed on</td><td class="good">No</td></tr>
+              <tr><td>Your history</td><td>Read and edited locally through the browser's history API</td><td class="good">No</td></tr>
+              <tr><td>Word list, settings, counters</td><td>Stored in the browser's local extension storage</td><td class="good">No</td></tr>
+              <tr><td>Community domain list (optional, off by default)</td><td>Downloaded from GitHub once a week</td><td class="bad">Yes, this one request</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="note">
+          The community list comes from
+          <a href="https://github.com/Bon-Appetit/porn-domains" rel="noopener">Bon-Appetit/porn-domains</a>
+          (CC BY-SA 4.0). Turning it on is the only thing that makes the extension talk to the network.
+        </p>
+      </div>
+    </section>
+
+    <section id="compare">
+      <div class="container">
+        <div class="section-head">
+          <h2>How it compares</h2>
+          <p>There are many ways to keep a history clean. Most of them need you to remember.</p>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>&nbsp;</th>
+                <th>History Ghost</th>
+                <th>Clearing history by hand</th>
+                <th>Private window</th>
+                <th>Typical cleaner</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>Works automatically</td><td class="good">Yes, as you browse</td><td class="bad">No</td><td>Only for that window</td><td>On a schedule</td></tr>
+              <tr><td>Keeps the rest of your history</td><td class="good">Yes</td><td class="bad">No, unless you pick entries one by one</td><td class="good">Yes</td><td>Depends</td></tr>
+              <tr><td>Removes what is already stored</td><td class="good">Yes, one click</td><td class="bad">Slow</td><td class="bad">Nothing to clean</td><td>Yes</td></tr>
+              <tr><td>Understands Persian and Finglish</td><td class="good">Yes</td><td>–</td><td>–</td><td class="bad">Rarely</td></tr>
+              <tr><td>Sends data to a server</td><td class="good">Never</td><td class="good">Never</td><td class="good">Never</td><td class="bad">Often</td></tr>
+              <tr><td>Open source</td><td class="good">Yes, MIT</td><td>–</td><td>–</td><td class="bad">Usually not</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="install">
+      <div class="container">
+        <div class="section-head">
+          <h2>Install</h2>
+          <p>Two packages, same extension. Pick your browser and follow three steps.</p>
+        </div>
+
+        <div data-tabs>
+          <div class="tabs" role="tablist" aria-label="Browser">
+            <button class="tab" type="button" role="tab" data-tab="chrome" aria-selected="true">Chrome</button>
+            <button class="tab" type="button" role="tab" data-tab="edge" aria-selected="false">Edge</button>
+            <button class="tab" type="button" role="tab" data-tab="brave" aria-selected="false">Brave</button>
+            <button class="tab" type="button" role="tab" data-tab="opera" aria-selected="false">Opera / Vivaldi</button>
+            <button class="tab" type="button" role="tab" data-tab="firefox" aria-selected="false">Firefox</button>
+          </div>
+
+          <div class="card">
+            <div class="tabpanel" role="tabpanel" id="install-chrome">
+              <ol class="steps">
+                <li>Download <a data-asset="chromium" href="https://github.com/Hsoofi82/history-ghost/releases/latest">the Chromium package</a> and unzip it.</li>
+                <li>Open <kbd>chrome://extensions</kbd> and turn on <strong>Developer mode</strong>.</li>
+                <li>Press <strong>Load unpacked</strong> and choose the unzipped folder.</li>
+              </ol>
+              <p class="note">Prefer to build from source? Clone the repository and load the <code>src</code> folder directly.</p>
+            </div>
+            <div class="tabpanel" role="tabpanel" id="install-edge" hidden>
+              <ol class="steps">
+                <li>Download <a data-asset="chromium" href="https://github.com/Hsoofi82/history-ghost/releases/latest">the Chromium package</a> and unzip it.</li>
+                <li>Open <kbd>edge://extensions</kbd> and turn on <strong>Developer mode</strong>.</li>
+                <li>Press <strong>Load unpacked</strong> and choose the unzipped folder.</li>
+              </ol>
+            </div>
+            <div class="tabpanel" role="tabpanel" id="install-brave" hidden>
+              <ol class="steps">
+                <li>Download <a data-asset="chromium" href="https://github.com/Hsoofi82/history-ghost/releases/latest">the Chromium package</a> and unzip it.</li>
+                <li>Open <kbd>brave://extensions</kbd> and turn on <strong>Developer mode</strong>.</li>
+                <li>Press <strong>Load unpacked</strong> and choose the unzipped folder.</li>
+              </ol>
+            </div>
+            <div class="tabpanel" role="tabpanel" id="install-opera" hidden>
+              <ol class="steps">
+                <li>Download <a data-asset="chromium" href="https://github.com/Hsoofi82/history-ghost/releases/latest">the Chromium package</a> and unzip it.</li>
+                <li>Open <kbd>opera://extensions</kbd> (or <kbd>vivaldi://extensions</kbd>) and turn on <strong>Developer mode</strong>.</li>
+                <li>Press <strong>Load unpacked</strong> and choose the unzipped folder.</li>
+              </ol>
+            </div>
+            <div class="tabpanel" role="tabpanel" id="install-firefox" hidden>
+              <ol class="steps">
+                <li>Download <a data-asset="firefox" href="https://github.com/Hsoofi82/history-ghost/releases/latest">the Firefox package</a> and unzip it.</li>
+                <li>Open <kbd>about:debugging#/runtime/this-firefox</kbd>.</li>
+                <li>Press <strong>Load Temporary Add-on…</strong> and choose the <code>manifest.json</code> inside the unzipped folder.</li>
+              </ol>
+              <p class="note">A temporary add-on is removed when Firefox closes. To keep it, use Firefox Developer Edition or Nightly with signature checks turned off, or submit the package to addons.mozilla.org, which is free.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq">
+      <div class="container">
+        <div class="section-head">
+          <h2>Questions and answers</h2>
+          <p>Short answers to the things people ask first.</p>
+        </div>
+        <div class="faq">
+          <details open>
+            <summary>Does History Ghost send my browsing data anywhere?</summary>
+            <p>No. Every check runs inside your browser. The only network request the extension ever makes is the optional download of the community domain list from GitHub, and only after you turn that option on.</p>
+          </details>
+          <details>
+            <summary>Which browsers are supported?</summary>
+            <p>Chrome, Edge, Brave, Opera, Vivaldi, Arc, Yandex and other Chromium browsers use the Chromium package. Firefox, LibreWolf, Waterfox and other Firefox-based browsers use the Firefox package. Safari is not supported, because Safari extensions can only be built on macOS.</p>
+          </details>
+          <details>
+            <summary>Does it block pages, or only clean history?</summary>
+            <p>It only removes entries from your browsing history. It does not block, hide or change any page you visit.</p>
+          </details>
+          <details>
+            <summary>Can it remove pages that are already in my history?</summary>
+            <p>Yes. Open the popup and press <strong>Scan entire history</strong>. Every stored entry is checked, including subdomains of blocked sites, and the matches are removed.</p>
+          </details>
+          <details>
+            <summary>Why is a normal page sometimes removed?</summary>
+            <p>A strong word in the address or title removes the page on a single match. If an ordinary site uses such a word, export the word list, add the site to <code>allowDomains</code>, and import the file again. It will never be touched.</p>
+          </details>
+          <details>
+            <summary>How good is the word list?</summary>
+            <p>The built-in list has 3,055 words and phrases in English, Persian and Finglish, plus 423 sites. The optional community list adds about 400,000 domains. No list catches everything, which is why the list is editable.</p>
+          </details>
+          <details>
+            <summary>Does it slow down my browser?</summary>
+            <p>No measurable cost. The matcher is compiled once, a text check takes about two milliseconds, and nothing runs while no page is loading.</p>
+          </details>
+          <details>
+            <summary>Is it free and open source?</summary>
+            <p>Yes. History Ghost is released under the MIT license and the full source code is on <a href="https://github.com/Hsoofi82/history-ghost" rel="noopener">GitHub</a>.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="cta">
+          <h2>Make your history boring again</h2>
+          <p>Install it once, forget about it, and let the ghost do the housekeeping.</p>
+          <div class="cta-row">
+            <a class="btn btn-primary" data-asset="chromium" href="https://github.com/Hsoofi82/history-ghost/releases/latest">Download for your browser</a>
+            <a class="btn btn-ghost" href="https://github.com/Hsoofi82/history-ghost" rel="noopener">Star on GitHub</a>
+            <a class="btn btn-ghost" href="fa/" hreflang="fa">نسخه فارسی</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <strong>History Ghost</strong> · v6.2.0 · MIT license ·
+        <a href="https://github.com/Hsoofi82/history-ghost" rel="noopener">Source code</a>
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/Hsoofi82/history-ghost/releases" rel="noopener">Releases</a>
+        <a href="https://github.com/Hsoofi82/history-ghost/issues" rel="noopener">Issues</a>
+        <a href="https://github.com/Hsoofi82/history-ghost/blob/main/docs/PRIVACY.md" rel="noopener">Privacy</a>
+        <a href="https://github.com/Bon-Appetit/porn-domains" rel="noopener">Community list (CC BY-SA 4.0)</a>
+        <a href="fa/" hreflang="fa">فارسی</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/text.js"></script>
+  <script src="assets/detector.js"></script>
+  <script src="assets/site.js"></script>
+</body>
+</html>

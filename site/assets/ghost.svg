@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 220" role="img" aria-label="History Ghost">
+  <defs>
+    <radialGradient id="hgBody" cx="50%" cy="38%" r="62%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="70%" stop-color="#f1f3f8"/>
+      <stop offset="100%" stop-color="#d5d9e6"/>
+    </radialGradient>
+    <linearGradient id="hgShade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#b9c0d6" stop-opacity=".55"/>
+    </linearGradient>
+  </defs>
+
+  <!-- arms -->
+  <ellipse cx="30" cy="104" rx="19" ry="12" fill="url(#hgBody)" transform="rotate(-22 30 104)"/>
+  <ellipse cx="170" cy="104" rx="19" ry="12" fill="url(#hgBody)" transform="rotate(22 170 104)"/>
+
+  <!-- body -->
+  <path d="M100 12 C142 12 168 40 168 84 L168 152 C168 172 150 178 142 163 C134 148 118 152 112 167 C106 182 94 182 88 167 C82 152 66 148 58 163 C50 178 32 172 32 152 L32 84 C32 40 58 12 100 12 Z" fill="url(#hgBody)"/>
+  <path d="M100 12 C142 12 168 40 168 84 L168 152 C168 172 150 178 142 163 C134 148 118 152 112 167 C106 182 94 182 88 167 C82 152 66 148 58 163 C50 178 32 172 32 152 L32 84 C32 40 58 12 100 12 Z" fill="url(#hgShade)"/>
+
+  <!-- highlight -->
+  <ellipse cx="76" cy="48" rx="26" ry="15" fill="#ffffff" opacity=".55" transform="rotate(-24 76 48)"/>
+
+  <!-- face -->
+  <ellipse cx="78" cy="80" rx="9.5" ry="15" fill="#0d0f1a"/>
+  <ellipse cx="122" cy="80" rx="9.5" ry="15" fill="#0d0f1a"/>
+  <path d="M66 112 Q100 105 134 112 Q100 162 66 112 Z" fill="#0d0f1a"/>
+  <ellipse cx="100" cy="140" rx="17" ry="12" fill="#ff6b8b"/>
+</svg>

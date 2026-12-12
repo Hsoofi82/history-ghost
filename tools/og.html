@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>History Ghost — social preview</title>
+<!--
+  Source for site/assets/og.png (1200x630). Render it with a headless browser:
+
+    chrome --headless=new --hide-scrollbars --window-size=1200,630 \
+           --screenshot=site/assets/og.png tools/og.html
+
+  Only used to produce the image; it is not part of the published site.
+-->
+<style>
+  :root {
+    --bg: #060913; --bg-soft: #0b1122; --card: #101830; --border: #1d2947;
+    --text: #e9edfb; --muted: #93a1c6; --accent: #8b8cf9; --accent-2: #c084fc;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; width: 1200px; height: 630px; overflow: hidden; }
+  body {
+    position: relative; padding: 72px 80px; color: var(--text);
+    font: 400 22px/1.5 "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
+    background:
+      radial-gradient(60rem 40rem at 12% -10%, rgba(139, 140, 249, .30), transparent 60%),
+      radial-gradient(50rem 35rem at 92% 0%, rgba(192, 132, 252, .24), transparent 60%),
+      linear-gradient(180deg, var(--bg-soft), var(--bg) 55%);
+  }
+  .grid {
+    position: absolute; inset: 0; opacity: .4;
+    background-image:
+      linear-gradient(rgba(147, 161, 198, .07) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(147, 161, 198, .07) 1px, transparent 1px);
+    background-size: 56px 56px;
+  }
+  .wrap { position: relative; display: flex; align-items: center; justify-content: space-between; height: 100%; gap: 40px; }
+  .left { max-width: 640px; }
+  .brand { display: flex; align-items: center; gap: 16px; font-size: 30px; font-weight: 700; letter-spacing: .2px; }
+  .brand img { width: 56px; height: 56px; }
+  h1 { font-size: 62px; line-height: 1.08; margin: 34px 0 24px; letter-spacing: -1px; }
+  h1 span { color: var(--accent); }
+  p { margin: 0 0 34px; color: var(--muted); font-size: 25px; }
+  .tags { display: flex; flex-wrap: wrap; gap: 12px; }
+  .tag {
+    padding: 9px 20px; border-radius: 999px; font-size: 20px; font-weight: 600;
+    border: 1px solid var(--border); background: rgba(16, 24, 48, .8); color: var(--text);
+  }
+  .tag.hot { background: linear-gradient(135deg, var(--accent), var(--accent-2)); border-color: transparent; color: #0b0f1f; }
+  .art { position: relative; width: 380px; flex: none; display: grid; place-items: center; }
+  .art img { width: 340px; height: auto; filter: drop-shadow(0 30px 60px rgba(0, 0, 0, .55)); }
+</style>
+</head>
+<body>
+  <div class="grid"></div>
+  <div class="wrap">
+    <div class="left">
+      <div class="brand">
+        <img src="../site/assets/icon128.png" alt="">
+        History Ghost
+      </div>
+      <h1>Your history, minus the parts you would rather <span>never see</span>.</h1>
+      <p>Removes adult pages from your browser history in real time. 100% local and private.</p>
+      <div class="tags">
+        <span class="tag hot">Free &amp; open source</span>
+        <span class="tag">Chrome</span>
+        <span class="tag">Edge</span>
+        <span class="tag">Brave</span>
+        <span class="tag">Opera</span>
+        <span class="tag">Vivaldi</span>
+        <span class="tag">Firefox</span>
+      </div>
+    </div>
+    <div class="art">
+      <img src="../site/assets/ghost.svg" alt="">
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hsoofi82.github.io/history-ghost/sitemap.xml

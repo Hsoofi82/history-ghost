@@ -1,0 +1,29 @@
+{
+  "name": "history-ghost",
+  "version": "6.2.0",
+  "private": true,
+  "description": "Browser extension that removes adult-content pages and sites from your browsing history in real time. Works in Chrome, Edge, Brave, Opera, Vivaldi and Firefox.",
+  "license": "MIT",
+  "homepage": "https://hsoofi82.github.io/history-ghost/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Hsoofi82/history-ghost.git"
+  },
+  "keywords": [
+    "browser-extension",
+    "chrome-extension",
+    "firefox-addon",
+    "history-cleaner",
+    "privacy",
+    "manifest-v3"
+  ],
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "site": "node tools/build-site.mjs",
+    "test": "node tools/test-matcher.mjs && node tools/test-background.mjs",
+    "all": "npm test && npm run build && npm run site"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

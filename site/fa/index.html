@@ -1,0 +1,504 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>History Ghost — حذف خودکار صفحات بزرگسال از تاریخچه مرورگر</title>
+  <meta name="description" content="History Ghost یک افزونه رایگان و متن‌باز است که صفحات و سایت‌های بزرگسال را در لحظه از تاریخچه مرورگر شما حذف می‌کند. سازگار با کروم، اج، بریو، اپرا، ویوالدی و فایرفاکس. کاملاً محلی و خصوصی.">
+  <meta name="keywords" content="history ghost, حذف تاریخچه مرورگر, پاک کردن تاریخچه, حذف سایت بزرگسال از تاریخچه, افزونه کروم, افزونه فایرفاکس, حریم خصوصی, پاک‌کننده تاریخچه, فیلتر محتوای بزرگسال">
+  <meta name="author" content="Hsoofi82">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://hsoofi82.github.io/history-ghost/fa/">
+  <link rel="alternate" hreflang="fa" href="https://hsoofi82.github.io/history-ghost/fa/">
+  <link rel="alternate" hreflang="en" href="https://hsoofi82.github.io/history-ghost/">
+  <link rel="alternate" hreflang="x-default" href="https://hsoofi82.github.io/history-ghost/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="History Ghost">
+  <meta property="og:title" content="History Ghost — حذف خودکار صفحات بزرگسال از تاریخچه مرورگر">
+  <meta property="og:description" content="افزونه رایگان و متن‌باز برای حذف لحظه‌ای صفحات و سایت‌های بزرگسال از تاریخچه مرورگر. کروم، اج، بریو، اپرا، ویوالدی و فایرفاکس. هیچ داده‌ای از دستگاه شما خارج نمی‌شود.">
+  <meta property="og:url" content="https://hsoofi82.github.io/history-ghost/fa/">
+  <meta property="og:image" content="https://hsoofi82.github.io/history-ghost/assets/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="fa_IR">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="History Ghost — حذف صفحات بزرگسال از تاریخچه مرورگر">
+  <meta name="twitter:description" content="افزونه رایگان و متن‌باز برای کروم، اج، بریو، اپرا، ویوالدی و فایرفاکس. لحظه‌ای، محلی و خصوصی.">
+  <meta name="twitter:image" content="https://hsoofi82.github.io/history-ghost/assets/og.png">
+
+  <link rel="icon" type="image/png" sizes="128x128" href="../assets/icon128.png">
+  <link rel="apple-touch-icon" href="../assets/icon128.png">
+  <link rel="manifest" href="../site.webmanifest">
+  <link rel="stylesheet" href="../assets/site.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "History Ghost",
+        "applicationCategory": "BrowserApplication",
+        "applicationSubCategory": "افزونه حریم خصوصی",
+        "operatingSystem": "Chrome, Edge, Brave, Opera, Vivaldi, Firefox",
+        "softwareVersion": "6.2.0",
+        "inLanguage": "fa",
+        "url": "https://hsoofi82.github.io/history-ghost/fa/",
+        "downloadUrl": "https://github.com/Hsoofi82/history-ghost/releases/latest",
+        "image": "https://hsoofi82.github.io/history-ghost/assets/og.png",
+        "license": "https://github.com/Hsoofi82/history-ghost/blob/main/LICENSE",
+        "isAccessibleForFree": true,
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+        "author": { "@type": "Person", "name": "Hsoofi82", "url": "https://github.com/Hsoofi82" },
+        "description": "افزونه‌ای که صفحات و سایت‌های بزرگسال را در لحظه از تاریخچه مرورگر حذف می‌کند. همه پردازش‌ها روی دستگاه شما انجام می‌شود."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "آیا History Ghost داده‌های مرور من را به جایی می‌فرستد؟",
+            "acceptedAnswer": { "@type": "Answer", "text": "خیر. همه بررسی‌ها داخل مرورگر شما انجام می‌شود. تنها درخواست شبکه‌ای افزونه، دانلود اختیاری لیست دامنه‌های جامعه از گیت‌هاب است که فقط پس از فعال‌سازی شما انجام می‌شود." }
+          },
+          {
+            "@type": "Question",
+            "name": "از چه مرورگرهایی پشتیبانی می‌کند؟",
+            "acceptedAnswer": { "@type": "Answer", "text": "کروم، اج، بریو، اپرا، ویوالدی، آرک، یاندکس و سایر مرورگرهای مبتنی بر کرومیوم از بسته Chromium و فایرفاکس، لیبری‌ولف، واترفاکس و سایر مرورگرهای مبتنی بر فایرفاکس از بسته Firefox استفاده می‌کنند." }
+          },
+          {
+            "@type": "Question",
+            "name": "آیا صفحات را مسدود می‌کند یا فقط تاریخچه را پاک می‌کند؟",
+            "acceptedAnswer": { "@type": "Answer", "text": "فقط ورودی‌های تاریخچه را حذف می‌کند و هیچ صفحه‌ای را مسدود، پنهان یا تغییر نمی‌دهد." }
+          },
+          {
+            "@type": "Question",
+            "name": "آیا صفحاتی که از قبل در تاریخچه هستند هم حذف می‌شوند؟",
+            "acceptedAnswer": { "@type": "Answer", "text": "بله. پاپ‌آپ افزونه را باز کنید و دکمه «اسکن کل تاریخچه» را بزنید." }
+          },
+          {
+            "@type": "Question",
+            "name": "چرا گاهی یک صفحه عادی حذف می‌شود؟",
+            "acceptedAnswer": { "@type": "Answer", "text": "واژه‌های قوی با یک بار دیده‌شدن صفحه را حذف می‌کنند. اگر سایتی عادی چنین واژه‌ای دارد، با Export و Import لیست واژه‌ها، آن دامنه را به allowDomains اضافه کنید." }
+          },
+          {
+            "@type": "Question",
+            "name": "آیا رایگان و متن‌باز است؟",
+            "acceptedAnswer": { "@type": "Answer", "text": "بله. با مجوز MIT منتشر شده و کد کامل آن روی گیت‌هاب است." }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <div class="glow" aria-hidden="true"></div>
+  <div class="grid-lines" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="./">
+        <img src="../assets/icon128.png" width="30" height="30" alt="آیکون History Ghost">
+        <span>History Ghost</span>
+      </a>
+      <nav class="nav-links" aria-label="بخش‌ها">
+        <a href="#how">نحوه کار</a>
+        <a href="#demo">امتحانش کن</a>
+        <a href="#features">امکانات</a>
+        <a href="#privacy">حریم خصوصی</a>
+        <a href="#install">نصب</a>
+        <a href="#faq">سؤال‌ها</a>
+      </nav>
+      <span class="lang" role="group" aria-label="زبان">
+        <a href="../" hreflang="en">EN</a>
+        <a href="./" aria-current="true" hreflang="fa">فارسی</a>
+      </span>
+      <a class="btn btn-ghost btn-sm" href="https://github.com/Hsoofi82/history-ghost" rel="noopener">
+        GitHub ★ <span data-stars>0</span>
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <section class="hero">
+        <div>
+          <span class="eyebrow">رایگان · متن‌باز · Manifest V3 · <span data-release-tag>v6.2.0</span></span>
+          <h1>تاریخچه‌ات، بدون آن بخش‌هایی که <span class="ghost-text">ترجیح می‌دهی نبینی</span>.</h1>
+          <p class="lead">
+            History Ghost هر صفحه‌ای را که باز می‌کنی بررسی می‌کند و صفحات و سایت‌های بزرگسال را همان لحظه از
+            تاریخچه مرورگر حذف می‌کند. همه‌چیز روی دستگاه خودت انجام می‌شود، در لحظه، و هیچ داده‌ای جایی فرستاده نمی‌شود.
+          </p>
+          <div class="cta-row">
+            <a class="btn btn-primary" data-asset="chromium" href="https://github.com/Hsoofi82/history-ghost/releases/latest">دانلود برای مرورگر شما</a>
+            <a class="btn btn-ghost" href="#install">نصب در ۳۰ ثانیه</a>
+            <a class="btn btn-ghost" href="https://github.com/Hsoofi82/history-ghost" rel="noopener">مشاهده سورس</a>
+          </div>
+          <p class="cta-note">
+            سازگار با کروم، اج، بریو، اپرا، ویوالدی و فایرفاکس. بدون حساب کاربری، بدون ردیابی، بدون تبلیغات.
+          </p>
+        </div>
+
+        <div class="hero-art">
+          <div class="ghost-stage">
+            <span class="ghost-tag">در لحظه</span>
+            <img class="ghost-svg" src="../assets/ghost.svg" width="320" height="352" alt="روح History Ghost که بالای فهرست تاریخچه شناور است">
+            <div class="history-card" aria-hidden="true">
+              <div class="hc-title"><span>تاریخچه</span><span>همین الان</span></div>
+              <div class="hc-row clean"><span class="dot"></span><span class="txt">en.wikipedia.org/wiki/Internet_history</span></div>
+              <div class="hc-row removed"><span class="dot"></span><span class="txt">site-a.example/watch/…</span></div>
+              <div class="hc-row removed"><span class="dot"></span><span class="txt">site-b.example/video/…</span></div>
+              <div class="hc-row clean"><span class="dot"></span><span class="txt">example.org/blog/how-browsers-work</span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="stats">
+        <div class="stat"><div class="num">۳٬۰۵۵</div><div class="lbl">واژه به انگلیسی، فارسی و فینگلیش</div></div>
+        <div class="stat"><div class="num">۴۲۳</div><div class="lbl">سایت در لیست پیش‌فرض</div></div>
+        <div class="stat"><div class="num">~۴۰۰٬۰۰۰</div><div class="lbl">دامنه اضافه با لیست اختیاری</div></div>
+        <div class="stat"><div class="num">۰</div><div class="lbl">بایت داده ارسالی از دستگاه شما</div></div>
+      </div>
+    </div>
+
+    <section id="how">
+      <div class="container">
+        <div class="section-head">
+          <h2>نحوه کار</h2>
+          <p>چهار قدم، همه داخل مرورگر شما. صفحه همان لحظه‌ای که باز می‌شود بررسی می‌شود، نه ساعت‌ها بعد.</p>
+        </div>
+        <div class="pipeline">
+          <div class="step-card">
+            <div class="n">۱</div>
+            <h3>صفحه‌ای باز می‌کنید</h3>
+            <p>افزونه به‌محض تغییر آدرس، عنوان یا جابه‌جایی صفحه خبردار می‌شود.</p>
+          </div>
+          <div class="step-card">
+            <div class="n">۲</div>
+            <h3>آدرس و عنوان بررسی می‌شوند</h3>
+            <p>ابتدا با لیست سایت‌ها و سپس با لیست واژه‌های دوسطحی. پنهان‌کاری‌ها مثل ارقام، نمادها و نویسه‌های نامرئی قبل از بررسی خنثی می‌شوند.</p>
+          </div>
+          <div class="step-card">
+            <div class="n">۳</div>
+            <h3>متن صفحه بررسی می‌شود</h3>
+            <p>اگر فعالش کرده باشید، متن قابل‌مشاهده صفحه به‌صورت محلی امتیازدهی می‌شود. فقط نتیجه بله یا خیر به افزونه می‌رسد؛ متن هرگز ذخیره یا ارسال نمی‌شود.</p>
+          </div>
+          <div class="step-card">
+            <div class="n">۴</div>
+            <h3>ورودی حذف می‌شود</h3>
+            <p>صفحه از تاریخچه پاک می‌شود و همه صفحات ذخیره‌شده آن سایت هم همراهش می‌روند. شمارنده پاپ‌آپ بالا می‌رود.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="demo">
+      <div class="container">
+        <div class="section-head">
+          <h2>تشخیص‌دهنده را امتحان کنید</h2>
+          <p>این بخش همان موتور واقعی افزونه و لیست واژه‌های واقعی آن را روی چیزی که می‌نویسید اجرا می‌کند. هیچ‌چیز از این صفحه خارج نمی‌شود.</p>
+        </div>
+        <div class="card demo">
+          <div>
+            <div class="chips">
+              <button class="chip" type="button" data-example="https://en.wikipedia.org/wiki/Internet_history|History of the Internet|">صفحه عادی</button>
+              <button class="chip" type="button" data-example="https://example.edu/courses/adult-education|Adult education center|">یک واژه زمینه‌ای</button>
+              <button class="chip" type="button" data-example="https://example.com/shop|Lingerie and underwear shop|">دو واژه زمینه‌ای</button>
+            </div>
+            <div class="field">
+              <label for="demo-url">آدرس صفحه</label>
+              <input id="demo-url" type="url" inputmode="url" spellcheck="false" value="https://en.wikipedia.org/wiki/Internet_history" placeholder="https://example.com/page" dir="ltr">
+            </div>
+            <div class="field">
+              <label for="demo-title">عنوان صفحه</label>
+              <input id="demo-title" type="text" spellcheck="false" value="History of the Internet" placeholder="عنوان صفحه" dir="ltr">
+            </div>
+            <div class="field">
+              <label for="demo-text">متن قابل‌مشاهده صفحه (اختیاری، بررسی محلی)</label>
+              <textarea id="demo-text" rows="3" spellcheck="false" placeholder="متنی را برای اجرای قانون متن صفحه بچسبانید"></textarea>
+            </div>
+            <p class="note">لیست سایت‌ها هم بررسی می‌شود، پس می‌توانید هر آدرسی را امتحان کنید. واژه‌های قوی با یک بار دیده‌شدن صفحه را حذف می‌کنند و واژه‌های زمینه‌ای به دو مورد نیاز دارند.</p>
+          </div>
+
+          <div class="verdict is-kept" id="demo-result" aria-live="polite">
+            <div class="verdict-head">
+              <span class="verdict-badge" id="demo-badge">در حال بارگذاری</span>
+            </div>
+            <div class="rule" id="demo-rule">در حال بارگذاری لیست واژه‌ها…</div>
+            <div class="meters">
+              <div class="meter"><div class="k">واژه‌های قوی</div><div class="v" id="demo-strong">–</div></div>
+              <div class="meter"><div class="k">واژه‌های زمینه‌ای</div><div class="v" id="demo-contextual">–</div></div>
+              <div class="meter"><div class="k">لیست سایت‌ها</div><div class="v" id="demo-domain">–</div></div>
+              <div class="meter"><div class="k">متن صفحه (قوی / زمینه‌ای)</div><div class="v" id="demo-page">–</div></div>
+            </div>
+            <ul class="reasons" id="demo-reasons"></ul>
+            <div class="timing" id="demo-time"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="popup">
+      <div class="container">
+        <div class="popup-wrap">
+          <div class="popup-frame" title="پیش‌نمایش تعاملی پاپ‌آپ History Ghost">
+            <iframe src="../assets/popup-demo.html" loading="lazy" title="پیش‌نمایش پاپ‌آپ History Ghost"></iframe>
+          </div>
+          <div>
+            <div class="section-head">
+              <h2>کل افزونه در یک پاپ‌آپ کوچک</h2>
+              <p>این همان پاپ‌آپ واقعی است که با داده‌های نمونه اجرا می‌شود. کلیدی را بزنید یا دکمه‌ای را فشار دهید تا واکنشش را ببینید.</p>
+            </div>
+            <ul class="steps">
+              <li><strong>Auto-clean</strong> صفحات منطبق را همان لحظه حذف می‌کند.</li>
+              <li><strong>Scan page content</strong> بررسی محلی متن صفحه را اضافه می‌کند.</li>
+              <li><strong>Community site list</strong> حدود ۴۰۰٬۰۰۰ دامنه اضافه می‌کند و هفتگی به‌روز می‌شود.</li>
+              <li><strong>Scan entire history</strong> آنچه از قبل ذخیره شده را پاک می‌کند.</li>
+              <li><strong>Export، Import، Reset</strong> برای ویرایش لیست واژه‌ها در هر ویرایشگر متنی.</li>
+            </ul>
+            <p class="note">اعداد پیش‌نمایش ساختگی‌اند. در مرورگر شما شمارنده‌ها واقعی‌اند.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="features">
+      <div class="container">
+        <div class="section-head">
+          <h2>امکانات</h2>
+          <p>ساخته‌شده برای اینکه بی‌صدا، سریع و گول‌نخور باشد.</p>
+        </div>
+        <div class="features">
+          <div class="feature">
+            <div class="ico" aria-hidden="true">⚡</div>
+            <h3>حذف در لحظه</h3>
+            <p>صفحه‌ها هنگام بارگذاری بررسی می‌شوند، پس ورودی در تاریخچه منتظر یک کار زمان‌بندی‌شده نمی‌ماند.</p>
+          </div>
+          <div class="feature">
+            <div class="ico" aria-hidden="true">🧠</div>
+            <h3>لیست واژه دوسطحی</h3>
+            <p>واژه‌های قوی با یک بار دیده‌شدن صفحه را حذف می‌کنند. واژه‌های زمینه‌ای مثل «adult» به دو مورد نیاز دارند تا صفحات عادی سالم بمانند.</p>
+          </div>
+          <div class="feature">
+            <div class="ico" aria-hidden="true">🌍</div>
+            <h3>سه زبان</h3>
+            <p>واژه‌های انگلیسی، فارسی و فینگلیش بررسی می‌شوند، از جمله شکل‌های عربی حروف که در متن فارسی رایج‌اند.</p>
+          </div>
+          <div class="feature">
+            <div class="ico" aria-hidden="true">🕵️</div>
+            <h3>مقاوم در برابر پنهان‌کاری</h3>
+            <p>ارقام جایگزین حروف، نمادهای داخل واژه، حروف فاصله‌دار، نویسه‌های نامرئی و کدگذاری درصدی، همه قبل از بررسی خنثی می‌شوند.</p>
+          </div>
+          <div class="feature">
+            <div class="ico" aria-hidden="true">🧹</div>
+            <h3>پاک‌سازی کل سایت</h3>
+            <p>وقتی سایتی منطبق شد، همه صفحات ذخیره‌شده آن دامنه و زیردامنه‌هایش حذف می‌شوند، نه فقط صفحه‌ای که باز کرده‌اید.</p>
+          </div>
+          <div class="feature">
+            <div class="ico" aria-hidden="true">🪶</div>
+            <h3>سبک روی منابع</h3>
+            <p>موتور تطبیق یک بار ساخته می‌شود، بررسی متن حدود دو میلی‌ثانیه طول می‌کشد و وقتی صفحه‌ای در حال بارگذاری نیست چیزی اجرا نمی‌شود.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="privacy">
+      <div class="container">
+        <div class="section-head">
+          <h2>حریم خصوصی</h2>
+          <p>داده‌های مرور شما روی دستگاه خودتان می‌ماند. این جدول دقیقاً می‌گوید افزونه چه می‌خواند و چه می‌فرستد.</p>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>چه چیزی</th><th>کجا پردازش می‌شود</th><th>از دستگاه خارج می‌شود؟</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>آدرس و عنوان صفحات</td><td>درون خود افزونه بررسی می‌شود</td><td class="good">خیر</td></tr>
+              <tr><td>متن قابل‌مشاهده صفحه (اختیاری)</td><td>درون صفحه امتیازدهی می‌شود و فقط بله یا خیر منتقل می‌شود</td><td class="good">خیر</td></tr>
+              <tr><td>تاریخچه مرور</td><td>به‌صورت محلی با API تاریخچه مرورگر خوانده و ویرایش می‌شود</td><td class="good">خیر</td></tr>
+              <tr><td>لیست واژه‌ها، تنظیمات، شمارنده‌ها</td><td>در حافظه محلی افزونه در مرورگر ذخیره می‌شود</td><td class="good">خیر</td></tr>
+              <tr><td>لیست دامنه‌های جامعه (اختیاری، پیش‌فرض خاموش)</td><td>هفته‌ای یک بار از گیت‌هاب دانلود می‌شود</td><td class="bad">بله، فقط همین یک درخواست</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="note">
+          لیست جامعه از
+          <a href="https://github.com/Bon-Appetit/porn-domains" rel="noopener">Bon-Appetit/porn-domains</a>
+          (با مجوز CC BY-SA 4.0) می‌آید. فعال‌کردن آن تنها کاری است که افزونه را به شبکه وصل می‌کند.
+        </p>
+      </div>
+    </section>
+
+    <section id="compare">
+      <div class="container">
+        <div class="section-head">
+          <h2>مقایسه</h2>
+          <p>راه‌های زیادی برای تمیز نگه‌داشتن تاریخچه هست، اما بیشترشان به یادآوری شما نیاز دارند.</p>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>&nbsp;</th>
+                <th>History Ghost</th>
+                <th>پاک‌کردن دستی</th>
+                <th>پنجره خصوصی</th>
+                <th>پاک‌کننده‌های معمولی</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>خودکار کار می‌کند</td><td class="good">بله، حین مرور</td><td class="bad">خیر</td><td>فقط در همان پنجره</td><td>زمان‌بندی‌شده</td></tr>
+              <tr><td>بقیه تاریخچه را نگه می‌دارد</td><td class="good">بله</td><td class="bad">خیر، مگر تک‌تک انتخاب کنید</td><td class="good">بله</td><td>بستگی دارد</td></tr>
+              <tr><td>موارد ذخیره‌شده قبلی را حذف می‌کند</td><td class="good">بله، با یک کلیک</td><td class="bad">کند</td><td class="bad">چیزی برای پاک‌کردن نیست</td><td>بله</td></tr>
+              <tr><td>فارسی و فینگلیش را می‌فهمد</td><td class="good">بله</td><td>–</td><td>–</td><td class="bad">به‌ندرت</td></tr>
+              <tr><td>داده به سرور می‌فرستد</td><td class="good">هرگز</td><td class="good">هرگز</td><td class="good">هرگز</td><td class="bad">اغلب</td></tr>
+              <tr><td>متن‌باز</td><td class="good">بله، MIT</td><td>–</td><td>–</td><td class="bad">معمولاً خیر</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="install">
+      <div class="container">
+        <div class="section-head">
+          <h2>نصب</h2>
+          <p>دو بسته، یک افزونه. مرورگر خودتان را انتخاب کنید و سه قدم را بردارید.</p>
+        </div>
+
+        <div data-tabs>
+          <div class="tabs" role="tablist" aria-label="مرورگر">
+            <button class="tab" type="button" role="tab" data-tab="chrome" aria-selected="true">کروم</button>
+            <button class="tab" type="button" role="tab" data-tab="edge" aria-selected="false">اج</button>
+            <button class="tab" type="button" role="tab" data-tab="brave" aria-selected="false">بریو</button>
+            <button class="tab" type="button" role="tab" data-tab="opera" aria-selected="false">اپرا / ویوالدی</button>
+            <button class="tab" type="button" role="tab" data-tab="firefox" aria-selected="false">فایرفاکس</button>
+          </div>
+
+          <div class="card">
+            <div class="tabpanel" role="tabpanel" id="install-chrome">
+              <ol class="steps">
+                <li><a data-asset="chromium" href="https://github.com/Hsoofi82/history-ghost/releases/latest">بسته Chromium</a> را دانلود و از حالت فشرده خارج کنید.</li>
+                <li>آدرس <kbd dir="ltr">chrome://extensions</kbd> را باز کنید و <strong>Developer mode</strong> را روشن کنید.</li>
+                <li>دکمه <strong>Load unpacked</strong> را بزنید و پوشه خارج‌شده را انتخاب کنید.</li>
+              </ol>
+              <p class="note">ترجیح می‌دهید از سورس بسازید؟ ریپازیتوری را کلون کنید و پوشه <code>src</code> را مستقیم بارگذاری کنید.</p>
+            </div>
+            <div class="tabpanel" role="tabpanel" id="install-edge" hidden>
+              <ol class="steps">
+                <li><a data-asset="chromium" href="https://github.com/Hsoofi82/history-ghost/releases/latest">بسته Chromium</a> را دانلود و از حالت فشرده خارج کنید.</li>
+                <li>آدرس <kbd dir="ltr">edge://extensions</kbd> را باز کنید و <strong>Developer mode</strong> را روشن کنید.</li>
+                <li>دکمه <strong>Load unpacked</strong> را بزنید و پوشه خارج‌شده را انتخاب کنید.</li>
+              </ol>
+            </div>
+            <div class="tabpanel" role="tabpanel" id="install-brave" hidden>
+              <ol class="steps">
+                <li><a data-asset="chromium" href="https://github.com/Hsoofi82/history-ghost/releases/latest">بسته Chromium</a> را دانلود و از حالت فشرده خارج کنید.</li>
+                <li>آدرس <kbd dir="ltr">brave://extensions</kbd> را باز کنید و <strong>Developer mode</strong> را روشن کنید.</li>
+                <li>دکمه <strong>Load unpacked</strong> را بزنید و پوشه خارج‌شده را انتخاب کنید.</li>
+              </ol>
+            </div>
+            <div class="tabpanel" role="tabpanel" id="install-opera" hidden>
+              <ol class="steps">
+                <li><a data-asset="chromium" href="https://github.com/Hsoofi82/history-ghost/releases/latest">بسته Chromium</a> را دانلود و از حالت فشرده خارج کنید.</li>
+                <li>آدرس <kbd dir="ltr">opera://extensions</kbd> (یا <kbd dir="ltr">vivaldi://extensions</kbd>) را باز کنید و <strong>Developer mode</strong> را روشن کنید.</li>
+                <li>دکمه <strong>Load unpacked</strong> را بزنید و پوشه خارج‌شده را انتخاب کنید.</li>
+              </ol>
+            </div>
+            <div class="tabpanel" role="tabpanel" id="install-firefox" hidden>
+              <ol class="steps">
+                <li><a data-asset="firefox" href="https://github.com/Hsoofi82/history-ghost/releases/latest">بسته Firefox</a> را دانلود و از حالت فشرده خارج کنید.</li>
+                <li>آدرس <kbd dir="ltr">about:debugging#/runtime/this-firefox</kbd> را باز کنید.</li>
+                <li>دکمه <strong>Load Temporary Add-on…</strong> را بزنید و فایل <code>manifest.json</code> داخل پوشه را انتخاب کنید.</li>
+              </ol>
+              <p class="note">افزونه موقت با بستن فایرفاکس حذف می‌شود. برای نگه‌داشتن آن، از Firefox Developer Edition یا Nightly با خاموش‌کردن بررسی امضا استفاده کنید یا بسته را رایگان در addons.mozilla.org منتشر کنید.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq">
+      <div class="container">
+        <div class="section-head">
+          <h2>سؤال و جواب</h2>
+          <p>پاسخ کوتاه به چیزهایی که اول از همه پرسیده می‌شود.</p>
+        </div>
+        <div class="faq">
+          <details open>
+            <summary>آیا History Ghost داده‌های مرور من را به جایی می‌فرستد؟</summary>
+            <p>خیر. همه بررسی‌ها داخل مرورگر شما انجام می‌شود. تنها درخواست شبکه‌ای افزونه، دانلود اختیاری لیست دامنه‌های جامعه از گیت‌هاب است که فقط پس از فعال‌سازی شما انجام می‌شود.</p>
+          </details>
+          <details>
+            <summary>از چه مرورگرهایی پشتیبانی می‌کند؟</summary>
+            <p>کروم، اج، بریو، اپرا، ویوالدی، آرک، یاندکس و سایر مرورگرهای مبتنی بر کرومیوم از بسته Chromium و فایرفاکس، لیبری‌ولف، واترفاکس و سایر مرورگرهای مبتنی بر فایرفاکس از بسته Firefox استفاده می‌کنند. سافاری پشتیبانی نمی‌شود، چون افزونه‌های سافاری فقط روی macOS ساخته می‌شوند.</p>
+          </details>
+          <details>
+            <summary>آیا صفحات را مسدود می‌کند یا فقط تاریخچه را پاک می‌کند؟</summary>
+            <p>فقط ورودی‌های تاریخچه مرور را حذف می‌کند و هیچ صفحه‌ای را مسدود، پنهان یا تغییر نمی‌دهد.</p>
+          </details>
+          <details>
+            <summary>آیا صفحاتی که از قبل در تاریخچه هستند هم حذف می‌شوند؟</summary>
+            <p>بله. پاپ‌آپ افزونه را باز کنید و <strong>Scan entire history</strong> را بزنید. همه ورودی‌های ذخیره‌شده، از جمله زیردامنه‌های سایت‌های مسدود، بررسی و در صورت تطابق حذف می‌شوند.</p>
+          </details>
+          <details>
+            <summary>چرا گاهی یک صفحه عادی حذف می‌شود؟</summary>
+            <p>واژه‌های قوی با یک بار دیده‌شدن در آدرس یا عنوان صفحه را حذف می‌کنند. اگر سایتی عادی چنین واژه‌ای دارد، لیست واژه‌ها را Export کنید، دامنه را به <code>allowDomains</code> اضافه کنید و دوباره Import کنید. آن سایت دیگر هرگز دست نمی‌خورد.</p>
+          </details>
+          <details>
+            <summary>لیست واژه‌ها چقدر قوی است؟</summary>
+            <p>لیست پیش‌فرض ۳٬۰۵۵ واژه و عبارت به انگلیسی، فارسی و فینگلیش و ۴۲۳ سایت دارد. لیست اختیاری جامعه حدود ۴۰۰٬۰۰۰ دامنه اضافه می‌کند. هیچ لیستی همه‌چیز را نمی‌گیرد، به همین دلیل قابل ویرایش است.</p>
+          </details>
+          <details>
+            <summary>آیا مرورگر را کند می‌کند؟</summary>
+            <p>هزینه قابل‌اندازه‌گیری ندارد. موتور تطبیق یک بار ساخته می‌شود، بررسی متن حدود دو میلی‌ثانیه طول می‌کشد و وقتی صفحه‌ای در حال بارگذاری نیست چیزی اجرا نمی‌شود.</p>
+          </details>
+          <details>
+            <summary>آیا رایگان و متن‌باز است؟</summary>
+            <p>بله. History Ghost با مجوز MIT منتشر شده و کد کامل آن روی <a href="https://github.com/Hsoofi82/history-ghost" rel="noopener">گیت‌هاب</a> است.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="cta">
+          <h2>بگذارید تاریخچه‌تان دوباره خسته‌کننده شود</h2>
+          <p>یک بار نصب کنید، فراموشش کنید و بگذارید روح کارهای خانه را انجام دهد.</p>
+          <div class="cta-row">
+            <a class="btn btn-primary" data-asset="chromium" href="https://github.com/Hsoofi82/history-ghost/releases/latest">دانلود برای مرورگر شما</a>
+            <a class="btn btn-ghost" href="https://github.com/Hsoofi82/history-ghost" rel="noopener">ستاره در گیت‌هاب</a>
+            <a class="btn btn-ghost" href="../" hreflang="en">English version</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <strong>History Ghost</strong> · v6.2.0 · مجوز MIT ·
+        <a href="https://github.com/Hsoofi82/history-ghost" rel="noopener">کد منبع</a>
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/Hsoofi82/history-ghost/releases" rel="noopener">ریلیزها</a>
+        <a href="https://github.com/Hsoofi82/history-ghost/issues" rel="noopener">گزارش مشکل</a>
+        <a href="https://github.com/Hsoofi82/history-ghost/blob/main/docs/PRIVACY.md" rel="noopener">حریم خصوصی</a>
+        <a href="https://github.com/Bon-Appetit/porn-domains" rel="noopener">لیست جامعه (CC BY-SA 4.0)</a>
+        <a href="../" hreflang="en">English</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/text.js"></script>
+  <script src="../assets/detector.js"></script>
+  <script src="../assets/site.js"></script>
+</body>
+</html>
